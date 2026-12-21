@@ -1,0 +1,15 @@
+# Exploratory geographic check, written before new model estimates
+
+2026-12-21. Prior outcomes for 2018-2025 have already been inspected. This is discovery work, not a confirmatory test, and there is no held-out evidence.
+
+Question: does replacing the hand-entered border-hop proxy with independent polygon-derived continuous distance materially change the migration slope?
+
+Keep the existing 27 analytical units, 351 unordered pairs, migrant-stock transformation and equal pair/transition weights. Use the audited 2018-2025 reported dengue counts. Target the same descriptive coefficient per doubling of one plus stock. Compare earlier 2018-2021, original 2021-2025, extended 2018-2025 and extended excluding the transition ending 2025; no outcome-driven choice of preferred window.
+
+Source: geoBoundaries gbOpen IND ADM1, boundary ID IND-ADM1-93758946, metadata downloaded 2026-12-21. Inspect actual feature names/coverage rather than accepting its nominal 2011 year. Merge Andhra Pradesh and Telangana if separate. Exclude units outside the pilot, retain West Bengal as a geographic bridge. Source metadata credits DataMeet; its upstream page warns about positional shifts and some state labels/boundaries. Treat it as an independently sourced measurement with limitations, not official ground truth.
+
+Geometry: validate polygons and document any repairs. Project to an India-centered Lambert azimuthal equal-area CRS (lat_0=22, lon_0=80, WGS84, meters), calculate area centroids, transform centroids back to WGS84, then calculate WGS84 geodesic distance. This is land-area centroid separation, not population-weighted distance, travel time or movement. Check known examples, symmetric distances and analytical joins. Also derive representative interior points as a centroid-location sensitivity. Audit graph edges against polygon proximity, inspecting discrepancies before any graph correction; preserve the pilot graph.
+
+Models all include additive endpoint indicators: (1) endpoint only, (2) existing hop categories, (3) log centroid distance in km, (4) a natural cubic spline in log distance, (5) spline plus hop categories. For the spline fix knots at empirical 0, 1/3, 2/3, 1 quantiles of the 351 log distances, using SciPy CubicSpline natural boundary conditions; omit one of four cardinal basis columns because the endpoint indicators span an intercept. Do not select smoothness by the outcome. Repeat spline model with interior-point distances. Report all models, single-state deletion ranges, and single-transition deletions for the extended window. Ranges diagnose leverage, not statistical uncertainty.
+
+No independent-pair p-values. Shared endpoints, spatial covariance, serial dependence, low counts, source reporting changes, historical migration and pair-specific climate remain limitations. If estimates collapse or reverse, record it rather than seeking specifications that restore the association. Weather controls may be deferred if geography alone changes the substantive priority.

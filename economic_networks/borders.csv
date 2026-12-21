@@ -1,0 +1,29 @@
+state,code,neighbors
+Andhra Pradesh,AP,MH CG OD KA TN
+Arunachal Pradesh,AR,AS NL
+Assam,AS,NL MN MZ TR ML WB
+Bihar,BR,UP JH WB
+Chhattisgarh,CG,UP MP MH OD JH
+Goa,GA,MH KA
+Gujarat,GJ,RJ MP MH
+Haryana,HR,PB HP UP RJ DL
+Himachal Pradesh,HP,PB UK UP
+Jharkhand,JH,UP OD WB
+Karnataka,KA,MH KL TN
+Kerala,KL,TN
+Madhya Pradesh,MP,UP RJ MH
+Meghalaya,ML,
+Maharashtra,MH,
+Manipur,MN,NL MZ
+Mizoram,MZ,TR
+Nagaland,NL,
+Odisha,OD,WB
+Punjab,PB,RJ
+Rajasthan,RJ,UP
+Sikkim,SK,WB
+Tamil Nadu,TN,
+Tripura,TR,
+Uttar Pradesh,UP,DL UK
+Uttarakhand,UK,
+West Bengal,WB,
+NCT of Delhi,DL,

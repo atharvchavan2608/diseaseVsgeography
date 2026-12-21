@@ -1,0 +1,2 @@
+f7d1fdc9f969f3d46866f9f10a5ea1a0f7c4e02bdc0e8cc32e390bbb7bf5d657  raw/districts.geojson
+5b2db1444263fdb768e6cafbe87107f8f6ebc691c03dde7599b4b4e1c49f97ed  raw/metadata_adm2.json

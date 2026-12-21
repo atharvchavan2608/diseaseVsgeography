@@ -1,0 +1,125 @@
+unit,location.admin2.ID,location.admin2.name,location.admin3.ID,location.admin3.name,location.admin.hierarchy
+district_525,district_525,BENGALURU URBAN,,,REVENUE
+district_526,district_526,BENGALURU RURAL,,,REVENUE
+district_631,district_631,RAMANAGARA,,,REVENUE
+district_542,district_542,KOLAR,,,REVENUE
+district_630,district_630,CHIKKABALLAPURA,,,REVENUE
+district_548,district_548,TUMAKURU,,,REVENUE
+district_533,district_533,CHITRADURGA,,,REVENUE
+district_535,district_535,DAVANGERE,,,REVENUE
+district_547,district_547,SHIVAMOGGA,,,REVENUE
+district_527,district_527,BELAGAVI,,,REVENUE
+district_530,district_530,VIJAYAPURA,,,REVENUE
+district_524,district_524,BAGALKOTE,,,REVENUE
+district_536,district_536,DHARWAD,,,REVENUE
+district_537,district_537,GADAG,,,REVENUE
+district_540,district_540,HAVERI,,,REVENUE
+district_550,district_550,UTTARA KANNADA,,,REVENUE
+district_538,district_538,KALABURAGI,,,REVENUE
+district_635,district_635,YADGIR,,,REVENUE
+district_529,district_529,BIDAR,,,REVENUE
+district_528,district_528,BALLARI,,,REVENUE
+district_546,district_546,RAICHUR,,,REVENUE
+district_543,district_543,KOPPAL,,,REVENUE
+district_545,district_545,MYSURU,,,REVENUE
+district_531,district_531,CHAMARAJANAGARA,,,REVENUE
+district_544,district_544,MANDYA,,,REVENUE
+district_539,district_539,HASSAN,,,REVENUE
+district_534,district_534,DAKSHINA KANNADA,,,REVENUE
+district_549,district_549,UDUPI,,,REVENUE
+district_532,district_532,CHIKKAMAGALURU,,,REVENUE
+district_541,district_541,KODAGU,,,REVENUE
+ulb_276600,district_525,BENGALURU URBAN,ulb_276600,BBMP,ULB
+district_525,district_525,Bengaluru Urban,admin_0,,admin_0
+district_631,district_631,Ramanagara,admin_0,,admin_0
+district_542,district_542,Kolar,admin_0,,admin_0
+district_630,district_630,Chikkaballapura,admin_0,,admin_0
+district_548,district_548,Tumakuru,admin_0,,admin_0
+district_533,district_533,Chitradurga,admin_0,,admin_0
+district_535,district_535,Davangere,admin_0,,admin_0
+district_547,district_547,Shivamogga,admin_0,,admin_0
+district_527,district_527,Belagavi,admin_0,,admin_0
+district_530,district_530,Vijayapura,admin_0,,admin_0
+district_524,district_524,Bagalkote,admin_0,,admin_0
+district_536,district_536,Dharwad,admin_0,,admin_0
+district_537,district_537,Gadag,admin_0,,admin_0
+district_540,district_540,Haveri,admin_0,,admin_0
+district_550,district_550,Uttara Kannada,admin_0,,admin_0
+district_538,district_538,Kalaburagi,admin_0,,admin_0
+district_529,district_529,Bidar,admin_0,,admin_0
+district_528,district_528,Ballari,admin_0,,admin_0
+district_738,district_738,Vijayanagar,admin_0,,admin_0
+district_546,district_546,Raichur,admin_0,,admin_0
+district_543,district_543,Koppal,admin_0,,admin_0
+district_545,district_545,Mysuru,admin_0,,admin_0
+district_531,district_531,Chamarajanagara,admin_0,,admin_0
+district_544,district_544,Mandya,admin_0,,admin_0
+district_539,district_539,Hassan,admin_0,,admin_0
+district_534,district_534,Dakshina Kannada,admin_0,,admin_0
+district_549,district_549,Udupi,admin_0,,admin_0
+district_532,district_532,Chikkamagaluru,admin_0,,admin_0
+district_541,district_541,Kodagu,admin_0,,admin_0
+ulb_276600,district_525,Bengaluru Urban,ulb_276600,BBMP,ULB
+district_738,district_738,VIJAYANAGAR,,,REVENUE
+district_525,district_525,Bengaluru Urban,,,
+district_526,district_526,Bengaluru Rural,,,
+district_631,district_631,Ramanagara,,,
+district_542,district_542,Kolar,,,
+district_630,district_630,Chikkaballapura,,,
+district_548,district_548,Tumakuru,,,
+district_533,district_533,Chitradurga,,,
+district_535,district_535,Davangere,,,
+district_547,district_547,Shivamogga,,,
+district_527,district_527,Belagavi,,,
+district_530,district_530,Vijayapura,,,
+district_524,district_524,Bagalkote,,,
+district_536,district_536,Dharwad,,,
+district_537,district_537,Gadag,,,
+district_540,district_540,Haveri,,,
+district_550,district_550,Uttara Kannada,,,
+district_538,district_538,Kalaburagi,,,
+district_529,district_529,Bidar,,,
+district_528,district_528,Ballari,,,
+district_738,district_738,Vijayanagar,,,
+district_546,district_546,Raichur,,,
+district_543,district_543,Koppal,,,
+district_545,district_545,Mysuru,,,
+district_531,district_531,Chamarajanagara,,,
+district_544,district_544,Mandya,,,
+district_539,district_539,Hassan,,,
+district_534,district_534,Dakshina Kannada,,,
+district_549,district_549,Udupi,,,
+district_532,district_532,Chikkamagaluru,,,
+district_541,district_541,Kodagu,,,
+district_635,district_635,Yadgir,admin_0,,admin_0
+district_525,district_525,Bengaluru Urban,,,admin_0
+district_526,district_526,Bengaluru Rural,,,admin_0
+district_631,district_631,Ramanagara,,,admin_0
+district_542,district_542,Kolar,,,admin_0
+district_630,district_630,Chikkaballapura,,,admin_0
+district_548,district_548,Tumakuru,,,admin_0
+district_533,district_533,Chitradurga,,,admin_0
+district_535,district_535,Davangere,,,admin_0
+district_547,district_547,Shivamogga,,,admin_0
+district_527,district_527,Belagavi,,,admin_0
+district_530,district_530,Vijayapura,,,admin_0
+district_524,district_524,Bagalkote,,,admin_0
+district_536,district_536,Dharwad,,,admin_0
+district_537,district_537,Gadag,,,admin_0
+district_540,district_540,Haveri,,,admin_0
+district_550,district_550,Uttara Kannada,,,admin_0
+district_538,district_538,Kalaburagi,,,admin_0
+district_635,district_635,Yadgir,,,admin_0
+district_529,district_529,Bidar,,,admin_0
+district_528,district_528,Ballari,,,admin_0
+district_738,district_738,Vijayanagar,,,admin_0
+district_546,district_546,Raichur,,,admin_0
+district_543,district_543,Koppal,,,admin_0
+district_545,district_545,Mysuru,,,admin_0
+district_531,district_531,Chamarajanagara,,,admin_0
+district_544,district_544,Mandya,,,admin_0
+district_539,district_539,Hassan,,,admin_0
+district_534,district_534,Dakshina Kannada,,,admin_0
+district_549,district_549,Udupi,,,admin_0
+district_532,district_532,Chikkamagaluru,,,admin_0
+district_541,district_541,Kodagu,,,admin_0

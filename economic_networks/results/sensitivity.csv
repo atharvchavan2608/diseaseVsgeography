@@ -1,0 +1,34 @@
+,gap_change_per_doubling
+without_hops,-0.05160920998643426
+with_hops,-0.01509611036496108
+omit_state_Andhra Pradesh,-0.013645431744565933
+omit_state_Arunachal Pradesh,-0.014003271967063401
+omit_state_Assam,-0.01956037844872392
+omit_state_Bihar,-0.02335530477893306
+omit_state_Chhattisgarh,-0.012249389541281979
+omit_state_Goa,-0.019524571908903943
+omit_state_Gujarat,-0.01789585430061428
+omit_state_Haryana,-0.015497289677815083
+omit_state_Himachal Pradesh,-0.0029125840825546495
+omit_state_Jharkhand,-0.01544772084890762
+omit_state_Karnataka,-0.016878629624389452
+omit_state_Kerala,-0.015922882705101123
+omit_state_Madhya Pradesh,-0.015044630871577695
+omit_state_Meghalaya,-0.019725661511620304
+omit_state_Maharashtra,-0.014844110114303198
+omit_state_Manipur,-0.015929497837255408
+omit_state_Mizoram,-0.029568960126113514
+omit_state_Nagaland,-0.01563419123213567
+omit_state_Odisha,-0.003441448407410372
+omit_state_Punjab,-0.01581396390696909
+omit_state_Rajasthan,-0.01211154659460713
+omit_state_Sikkim,-0.02570800226106901
+omit_state_Tamil Nadu,-0.013490155267201405
+omit_state_Tripura,-0.017042133636951798
+omit_state_Uttar Pradesh,-0.007235536025390117
+omit_state_Uttarakhand,0.0032127829666935247
+omit_state_NCT of Delhi,-0.018283483051660093
+omit_change_ending_2022,-0.03315207349086803
+omit_change_ending_2023,-0.018115847000416768
+omit_change_ending_2024,-0.018487315714180243
+omit_change_ending_2025,0.009370794745620104

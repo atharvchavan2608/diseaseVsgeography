@@ -1,0 +1,649 @@
+period,model,omitted_state,slope
+earlier_2018_2021,endpoint_only,Andhra Pradesh,-0.008340535391982
+earlier_2018_2021,endpoint_only,Arunachal Pradesh,-0.006712468389892112
+earlier_2018_2021,endpoint_only,Assam,-0.013954640408739605
+earlier_2018_2021,endpoint_only,Bihar,-0.013103051304175528
+earlier_2018_2021,endpoint_only,Chhattisgarh,-0.010172221033233193
+earlier_2018_2021,endpoint_only,Goa,-0.0042392140608825
+earlier_2018_2021,endpoint_only,Gujarat,-0.01058234773290709
+earlier_2018_2021,endpoint_only,Haryana,-0.007330875827198365
+earlier_2018_2021,endpoint_only,Himachal Pradesh,-0.007894103155235251
+earlier_2018_2021,endpoint_only,Jharkhand,-0.011647307056462882
+earlier_2018_2021,endpoint_only,Karnataka,-0.0030948726190211965
+earlier_2018_2021,endpoint_only,Kerala,-0.007446874022741903
+earlier_2018_2021,endpoint_only,Madhya Pradesh,-0.009115177431347267
+earlier_2018_2021,endpoint_only,Meghalaya,-0.013279065679187348
+earlier_2018_2021,endpoint_only,Maharashtra,-0.008945590320776492
+earlier_2018_2021,endpoint_only,Manipur,-0.012964514540615832
+earlier_2018_2021,endpoint_only,Mizoram,-0.023025454702820837
+earlier_2018_2021,endpoint_only,Nagaland,-0.017400247908773363
+earlier_2018_2021,endpoint_only,Odisha,-0.011108074896943898
+earlier_2018_2021,endpoint_only,Punjab,-0.01157662294650793
+earlier_2018_2021,endpoint_only,Rajasthan,-0.009989870071027106
+earlier_2018_2021,endpoint_only,Sikkim,-0.007921135665490306
+earlier_2018_2021,endpoint_only,Tamil Nadu,-0.00441275339497456
+earlier_2018_2021,endpoint_only,Tripura,-0.015301003664328572
+earlier_2018_2021,endpoint_only,Uttar Pradesh,-0.010316324757671547
+earlier_2018_2021,endpoint_only,Uttarakhand,-0.009663160873578821
+earlier_2018_2021,endpoint_only,NCT of Delhi,-0.009604847993218733
+earlier_2018_2021,pilot_hops,Andhra Pradesh,-0.04006572231567299
+earlier_2018_2021,pilot_hops,Arunachal Pradesh,-0.025703285286157528
+earlier_2018_2021,pilot_hops,Assam,-0.04448791903791161
+earlier_2018_2021,pilot_hops,Bihar,-0.049116024647700186
+earlier_2018_2021,pilot_hops,Chhattisgarh,-0.03859667551360878
+earlier_2018_2021,pilot_hops,Goa,-0.041106234237689304
+earlier_2018_2021,pilot_hops,Gujarat,-0.03868530178192304
+earlier_2018_2021,pilot_hops,Haryana,-0.046466980721373986
+earlier_2018_2021,pilot_hops,Himachal Pradesh,-0.029844204382410516
+earlier_2018_2021,pilot_hops,Jharkhand,-0.05048541828496505
+earlier_2018_2021,pilot_hops,Karnataka,-0.041880840827556866
+earlier_2018_2021,pilot_hops,Kerala,-0.046853157872803614
+earlier_2018_2021,pilot_hops,Madhya Pradesh,-0.036044349456538116
+earlier_2018_2021,pilot_hops,Meghalaya,-0.05071577728398577
+earlier_2018_2021,pilot_hops,Maharashtra,-0.04127948155435461
+earlier_2018_2021,pilot_hops,Manipur,-0.04966340468287545
+earlier_2018_2021,pilot_hops,Mizoram,-0.05706878361499906
+earlier_2018_2021,pilot_hops,Nagaland,-0.039197784275782736
+earlier_2018_2021,pilot_hops,Odisha,-0.05167471712163007
+earlier_2018_2021,pilot_hops,Punjab,-0.04544939272475895
+earlier_2018_2021,pilot_hops,Rajasthan,-0.042670266106211115
+earlier_2018_2021,pilot_hops,Sikkim,-0.03577052964052931
+earlier_2018_2021,pilot_hops,Tamil Nadu,-0.03897262684532739
+earlier_2018_2021,pilot_hops,Tripura,-0.05183816346627933
+earlier_2018_2021,pilot_hops,Uttar Pradesh,-0.038033745321706
+earlier_2018_2021,pilot_hops,Uttarakhand,-0.03146252499576295
+earlier_2018_2021,pilot_hops,NCT of Delhi,-0.04885659914969967
+earlier_2018_2021,log_distance,Andhra Pradesh,-0.0013857678586427192
+earlier_2018_2021,log_distance,Arunachal Pradesh,0.007836503535835067
+earlier_2018_2021,log_distance,Assam,0.0008447490731646942
+earlier_2018_2021,log_distance,Bihar,-0.01156609836933268
+earlier_2018_2021,log_distance,Chhattisgarh,0.005928754476283773
+earlier_2018_2021,log_distance,Goa,-0.006220571672544467
+earlier_2018_2021,log_distance,Gujarat,0.006167050170175188
+earlier_2018_2021,log_distance,Haryana,-0.006541303506402246
+earlier_2018_2021,log_distance,Himachal Pradesh,0.014226675389501807
+earlier_2018_2021,log_distance,Jharkhand,-0.008068627172978175
+earlier_2018_2021,log_distance,Karnataka,0.00035525836262829925
+earlier_2018_2021,log_distance,Kerala,-0.00878380754685261
+earlier_2018_2021,log_distance,Madhya Pradesh,0.003667616109128443
+earlier_2018_2021,log_distance,Meghalaya,-0.014137677949760865
+earlier_2018_2021,log_distance,Maharashtra,-0.0013790557508649515
+earlier_2018_2021,log_distance,Manipur,-0.006178930481296678
+earlier_2018_2021,log_distance,Mizoram,-0.009520122854991448
+earlier_2018_2021,log_distance,Nagaland,0.0007362207118228608
+earlier_2018_2021,log_distance,Odisha,-0.0031054914882347007
+earlier_2018_2021,log_distance,Punjab,-0.0012573306190185422
+earlier_2018_2021,log_distance,Rajasthan,-2.917649028077589e-05
+earlier_2018_2021,log_distance,Sikkim,-0.004124520836793602
+earlier_2018_2021,log_distance,Tamil Nadu,-0.0017422792331696934
+earlier_2018_2021,log_distance,Tripura,-0.007968072067910042
+earlier_2018_2021,log_distance,Uttar Pradesh,0.0021606677647209435
+earlier_2018_2021,log_distance,Uttarakhand,0.015820995532672192
+earlier_2018_2021,log_distance,NCT of Delhi,-0.012132683827298742
+earlier_2018_2021,distance_spline,Andhra Pradesh,-0.0028074661283284926
+earlier_2018_2021,distance_spline,Arunachal Pradesh,0.006536626089645345
+earlier_2018_2021,distance_spline,Assam,-0.0011806909960158387
+earlier_2018_2021,distance_spline,Bihar,-0.012997225839090987
+earlier_2018_2021,distance_spline,Chhattisgarh,0.005676770171926129
+earlier_2018_2021,distance_spline,Goa,-0.00721616690851482
+earlier_2018_2021,distance_spline,Gujarat,0.0028078744909365728
+earlier_2018_2021,distance_spline,Haryana,-0.011043073823395281
+earlier_2018_2021,distance_spline,Himachal Pradesh,0.01397624738030069
+earlier_2018_2021,distance_spline,Jharkhand,-0.008832598753441154
+earlier_2018_2021,distance_spline,Karnataka,-0.0006433715820086852
+earlier_2018_2021,distance_spline,Kerala,-0.009617176321259942
+earlier_2018_2021,distance_spline,Madhya Pradesh,0.0024231533688965196
+earlier_2018_2021,distance_spline,Meghalaya,-0.01567870469123447
+earlier_2018_2021,distance_spline,Maharashtra,-0.002958963738989953
+earlier_2018_2021,distance_spline,Manipur,-0.007514713424244587
+earlier_2018_2021,distance_spline,Mizoram,-0.013238566279465316
+earlier_2018_2021,distance_spline,Nagaland,0.00014544179621295782
+earlier_2018_2021,distance_spline,Odisha,-0.005302021308599049
+earlier_2018_2021,distance_spline,Punjab,-0.004223223080080302
+earlier_2018_2021,distance_spline,Rajasthan,-0.0019125528353564683
+earlier_2018_2021,distance_spline,Sikkim,-0.005642660781752604
+earlier_2018_2021,distance_spline,Tamil Nadu,-0.002556303815767735
+earlier_2018_2021,distance_spline,Tripura,-0.0094801403928839
+earlier_2018_2021,distance_spline,Uttar Pradesh,0.0012894971657029996
+earlier_2018_2021,distance_spline,Uttarakhand,0.016309474220478563
+earlier_2018_2021,distance_spline,NCT of Delhi,-0.016036096905684645
+earlier_2018_2021,distance_spline_and_hops,Andhra Pradesh,-0.03398694164099946
+earlier_2018_2021,distance_spline_and_hops,Arunachal Pradesh,-0.016159870609480823
+earlier_2018_2021,distance_spline_and_hops,Assam,-0.030329089774117125
+earlier_2018_2021,distance_spline_and_hops,Bihar,-0.03906526754858705
+earlier_2018_2021,distance_spline_and_hops,Chhattisgarh,-0.023550903019322143
+earlier_2018_2021,distance_spline_and_hops,Goa,-0.031091872669551456
+earlier_2018_2021,distance_spline_and_hops,Gujarat,-0.02463194926949819
+earlier_2018_2021,distance_spline_and_hops,Haryana,-0.04101905289696333
+earlier_2018_2021,distance_spline_and_hops,Himachal Pradesh,-0.01661848047181306
+earlier_2018_2021,distance_spline_and_hops,Jharkhand,-0.04095067038668255
+earlier_2018_2021,distance_spline_and_hops,Karnataka,-0.030770060842125014
+earlier_2018_2021,distance_spline_and_hops,Kerala,-0.034562608988263806
+earlier_2018_2021,distance_spline_and_hops,Madhya Pradesh,-0.02312518409737012
+earlier_2018_2021,distance_spline_and_hops,Meghalaya,-0.039899422253147146
+earlier_2018_2021,distance_spline_and_hops,Maharashtra,-0.03037754759048107
+earlier_2018_2021,distance_spline_and_hops,Manipur,-0.03274588495209082
+earlier_2018_2021,distance_spline_and_hops,Mizoram,-0.03877133388481082
+earlier_2018_2021,distance_spline_and_hops,Nagaland,-0.025878331533261228
+earlier_2018_2021,distance_spline_and_hops,Odisha,-0.042648702661611464
+earlier_2018_2021,distance_spline_and_hops,Punjab,-0.03760014249340889
+earlier_2018_2021,distance_spline_and_hops,Rajasthan,-0.03417561526266143
+earlier_2018_2021,distance_spline_and_hops,Sikkim,-0.02900369384618372
+earlier_2018_2021,distance_spline_and_hops,Tamil Nadu,-0.03135172965976074
+earlier_2018_2021,distance_spline_and_hops,Tripura,-0.038251655927436436
+earlier_2018_2021,distance_spline_and_hops,Uttar Pradesh,-0.027474636981244423
+earlier_2018_2021,distance_spline_and_hops,Uttarakhand,-0.019886399922003403
+earlier_2018_2021,distance_spline_and_hops,NCT of Delhi,-0.04200397577351351
+earlier_2018_2021,interior_distance_spline,Andhra Pradesh,-0.0008432027800040707
+earlier_2018_2021,interior_distance_spline,Arunachal Pradesh,0.0077428453615005196
+earlier_2018_2021,interior_distance_spline,Assam,0.0009114404066656786
+earlier_2018_2021,interior_distance_spline,Bihar,-0.00897349243948197
+earlier_2018_2021,interior_distance_spline,Chhattisgarh,0.008996529327762352
+earlier_2018_2021,interior_distance_spline,Goa,-0.007555530961904114
+earlier_2018_2021,interior_distance_spline,Gujarat,0.004861525090936237
+earlier_2018_2021,interior_distance_spline,Haryana,-0.006511211686905841
+earlier_2018_2021,interior_distance_spline,Himachal Pradesh,0.014139458017235379
+earlier_2018_2021,interior_distance_spline,Jharkhand,-0.005066061569263945
+earlier_2018_2021,interior_distance_spline,Karnataka,-0.0001964514441152339
+earlier_2018_2021,interior_distance_spline,Kerala,-0.0072065401223562
+earlier_2018_2021,interior_distance_spline,Madhya Pradesh,0.002420521844238045
+earlier_2018_2021,interior_distance_spline,Meghalaya,-0.011628779739426085
+earlier_2018_2021,interior_distance_spline,Maharashtra,-0.0023462283014733807
+earlier_2018_2021,interior_distance_spline,Manipur,-0.00681270834954366
+earlier_2018_2021,interior_distance_spline,Mizoram,-0.012184257811962194
+earlier_2018_2021,interior_distance_spline,Nagaland,0.0005735327095833236
+earlier_2018_2021,interior_distance_spline,Odisha,-0.0024872413244807806
+earlier_2018_2021,interior_distance_spline,Punjab,-0.001635968397172818
+earlier_2018_2021,interior_distance_spline,Rajasthan,-4.457352756087589e-05
+earlier_2018_2021,interior_distance_spline,Sikkim,-0.003083046418368189
+earlier_2018_2021,interior_distance_spline,Tamil Nadu,-0.00010627153444475061
+earlier_2018_2021,interior_distance_spline,Tripura,-0.008049890017274984
+earlier_2018_2021,interior_distance_spline,Uttar Pradesh,0.003639662455202557
+earlier_2018_2021,interior_distance_spline,Uttarakhand,0.01631270194681482
+earlier_2018_2021,interior_distance_spline,NCT of Delhi,-0.011720406765879033
+pilot_2021_2025,endpoint_only,Andhra Pradesh,-0.05176059625842457
+pilot_2021_2025,endpoint_only,Arunachal Pradesh,-0.04185038894140414
+pilot_2021_2025,endpoint_only,Assam,-0.04655163491586865
+pilot_2021_2025,endpoint_only,Bihar,-0.05306099561994214
+pilot_2021_2025,endpoint_only,Chhattisgarh,-0.05251363493053275
+pilot_2021_2025,endpoint_only,Goa,-0.05057775116872578
+pilot_2021_2025,endpoint_only,Gujarat,-0.049973220514564466
+pilot_2021_2025,endpoint_only,Haryana,-0.051468746555150616
+pilot_2021_2025,endpoint_only,Himachal Pradesh,-0.05549559584867128
+pilot_2021_2025,endpoint_only,Jharkhand,-0.05389426943823658
+pilot_2021_2025,endpoint_only,Karnataka,-0.05188930854430388
+pilot_2021_2025,endpoint_only,Kerala,-0.053500813884653775
+pilot_2021_2025,endpoint_only,Madhya Pradesh,-0.05065867823111301
+pilot_2021_2025,endpoint_only,Meghalaya,-0.05588004606676738
+pilot_2021_2025,endpoint_only,Maharashtra,-0.052110184360288365
+pilot_2021_2025,endpoint_only,Manipur,-0.0493921716038993
+pilot_2021_2025,endpoint_only,Mizoram,-0.05219868384545366
+pilot_2021_2025,endpoint_only,Nagaland,-0.03581101876947442
+pilot_2021_2025,endpoint_only,Odisha,-0.052155637446256654
+pilot_2021_2025,endpoint_only,Punjab,-0.054722393776321585
+pilot_2021_2025,endpoint_only,Rajasthan,-0.0492250962513861
+pilot_2021_2025,endpoint_only,Sikkim,-0.05876877842912548
+pilot_2021_2025,endpoint_only,Tamil Nadu,-0.0517115522241036
+pilot_2021_2025,endpoint_only,Tripura,-0.058646540669266285
+pilot_2021_2025,endpoint_only,Uttar Pradesh,-0.05268986691261939
+pilot_2021_2025,endpoint_only,Uttarakhand,-0.054018657028141966
+pilot_2021_2025,endpoint_only,NCT of Delhi,-0.05205709827639432
+pilot_2021_2025,pilot_hops,Andhra Pradesh,-0.013645431744566394
+pilot_2021_2025,pilot_hops,Arunachal Pradesh,-0.014003271967063401
+pilot_2021_2025,pilot_hops,Assam,-0.01956037844872407
+pilot_2021_2025,pilot_hops,Bihar,-0.023355304778933213
+pilot_2021_2025,pilot_hops,Chhattisgarh,-0.012249389541282133
+pilot_2021_2025,pilot_hops,Goa,-0.019524571908903943
+pilot_2021_2025,pilot_hops,Gujarat,-0.017895854300614588
+pilot_2021_2025,pilot_hops,Haryana,-0.015497289677815235
+pilot_2021_2025,pilot_hops,Himachal Pradesh,-0.002912584082554188
+pilot_2021_2025,pilot_hops,Jharkhand,-0.01544772084890808
+pilot_2021_2025,pilot_hops,Karnataka,-0.0168786296243893
+pilot_2021_2025,pilot_hops,Kerala,-0.01592288270510128
+pilot_2021_2025,pilot_hops,Madhya Pradesh,-0.01504463087157785
+pilot_2021_2025,pilot_hops,Meghalaya,-0.01972566151162061
+pilot_2021_2025,pilot_hops,Maharashtra,-0.01484411011430335
+pilot_2021_2025,pilot_hops,Manipur,-0.015929497837255717
+pilot_2021_2025,pilot_hops,Mizoram,-0.029568960126113514
+pilot_2021_2025,pilot_hops,Nagaland,-0.01563419123213521
+pilot_2021_2025,pilot_hops,Odisha,-0.003441448407410372
+pilot_2021_2025,pilot_hops,Punjab,-0.01581396390696909
+pilot_2021_2025,pilot_hops,Rajasthan,-0.01211154659460713
+pilot_2021_2025,pilot_hops,Sikkim,-0.02570800226106901
+pilot_2021_2025,pilot_hops,Tamil Nadu,-0.013490155267201714
+pilot_2021_2025,pilot_hops,Tripura,-0.01704213363695164
+pilot_2021_2025,pilot_hops,Uttar Pradesh,-0.0072355360253899634
+pilot_2021_2025,pilot_hops,Uttarakhand,0.0032127829666938326
+pilot_2021_2025,pilot_hops,NCT of Delhi,-0.01828348305165994
+pilot_2021_2025,log_distance,Andhra Pradesh,-0.02521564059232957
+pilot_2021_2025,log_distance,Arunachal Pradesh,-0.02271918320705693
+pilot_2021_2025,log_distance,Assam,-0.029269088203407595
+pilot_2021_2025,log_distance,Bihar,-0.029716383101077614
+pilot_2021_2025,log_distance,Chhattisgarh,-0.024046136717943662
+pilot_2021_2025,log_distance,Goa,-0.030195228614995257
+pilot_2021_2025,log_distance,Gujarat,-0.0270015887859414
+pilot_2021_2025,log_distance,Haryana,-0.024014669619466848
+pilot_2021_2025,log_distance,Himachal Pradesh,-0.01433538262112573
+pilot_2021_2025,log_distance,Jharkhand,-0.03130193156660703
+pilot_2021_2025,log_distance,Karnataka,-0.03125181103864105
+pilot_2021_2025,log_distance,Kerala,-0.02557789712289752
+pilot_2021_2025,log_distance,Madhya Pradesh,-0.024820725324284365
+pilot_2021_2025,log_distance,Meghalaya,-0.029543546929934866
+pilot_2021_2025,log_distance,Maharashtra,-0.026636347423592544
+pilot_2021_2025,log_distance,Manipur,-0.028483293879604413
+pilot_2021_2025,log_distance,Mizoram,-0.03014312973806498
+pilot_2021_2025,log_distance,Nagaland,-0.025921448467193194
+pilot_2021_2025,log_distance,Odisha,-0.023332091376610162
+pilot_2021_2025,log_distance,Punjab,-0.027123086980245494
+pilot_2021_2025,log_distance,Rajasthan,-0.025595588177811334
+pilot_2021_2025,log_distance,Sikkim,-0.029179136166308284
+pilot_2021_2025,log_distance,Tamil Nadu,-0.02364901667058743
+pilot_2021_2025,log_distance,Tripura,-0.03443149012463269
+pilot_2021_2025,log_distance,Uttar Pradesh,-0.025380748883678268
+pilot_2021_2025,log_distance,Uttarakhand,-0.006787472619834249
+pilot_2021_2025,log_distance,NCT of Delhi,-0.02536382170959883
+pilot_2021_2025,distance_spline,Andhra Pradesh,-0.031122532897948404
+pilot_2021_2025,distance_spline,Arunachal Pradesh,-0.02972682744942153
+pilot_2021_2025,distance_spline,Assam,-0.03401873048221236
+pilot_2021_2025,distance_spline,Bihar,-0.03775842166880569
+pilot_2021_2025,distance_spline,Chhattisgarh,-0.025092941957861783
+pilot_2021_2025,distance_spline,Goa,-0.03345636604861668
+pilot_2021_2025,distance_spline,Gujarat,-0.03806546973031602
+pilot_2021_2025,distance_spline,Haryana,-0.03267747632075922
+pilot_2021_2025,distance_spline,Himachal Pradesh,-0.02322665601260568
+pilot_2021_2025,distance_spline,Jharkhand,-0.03703875787653174
+pilot_2021_2025,distance_spline,Karnataka,-0.03492205973779986
+pilot_2021_2025,distance_spline,Kerala,-0.030122696218359005
+pilot_2021_2025,distance_spline,Madhya Pradesh,-0.028617042805177177
+pilot_2021_2025,distance_spline,Meghalaya,-0.03647606283788191
+pilot_2021_2025,distance_spline,Maharashtra,-0.03358085434543516
+pilot_2021_2025,distance_spline,Manipur,-0.03221712013187248
+pilot_2021_2025,distance_spline,Mizoram,-0.038673698314418775
+pilot_2021_2025,distance_spline,Nagaland,-0.030838325938769198
+pilot_2021_2025,distance_spline,Odisha,-0.029366170239193485
+pilot_2021_2025,distance_spline,Punjab,-0.034717327702889586
+pilot_2021_2025,distance_spline,Rajasthan,-0.031427993332558135
+pilot_2021_2025,distance_spline,Sikkim,-0.038352462909151445
+pilot_2021_2025,distance_spline,Tamil Nadu,-0.030927238570959942
+pilot_2021_2025,distance_spline,Tripura,-0.04125463194638229
+pilot_2021_2025,distance_spline,Uttar Pradesh,-0.029827252253369286
+pilot_2021_2025,distance_spline,Uttarakhand,-0.013690336947909217
+pilot_2021_2025,distance_spline,NCT of Delhi,-0.03550680026000632
+pilot_2021_2025,distance_spline_and_hops,Andhra Pradesh,-0.022112088767758515
+pilot_2021_2025,distance_spline_and_hops,Arunachal Pradesh,-0.021715721820755114
+pilot_2021_2025,distance_spline_and_hops,Assam,-0.023921797529164807
+pilot_2021_2025,distance_spline_and_hops,Bihar,-0.029107775231994492
+pilot_2021_2025,distance_spline_and_hops,Chhattisgarh,-0.01540157568027329
+pilot_2021_2025,distance_spline_and_hops,Goa,-0.024938655064500704
+pilot_2021_2025,distance_spline_and_hops,Gujarat,-0.02682665826381889
+pilot_2021_2025,distance_spline_and_hops,Haryana,-0.023155704501067596
+pilot_2021_2025,distance_spline_and_hops,Himachal Pradesh,-0.012086682513471152
+pilot_2021_2025,distance_spline_and_hops,Jharkhand,-0.021800899920479393
+pilot_2021_2025,distance_spline_and_hops,Karnataka,-0.022347424934741348
+pilot_2021_2025,distance_spline_and_hops,Kerala,-0.021326272466789156
+pilot_2021_2025,distance_spline_and_hops,Madhya Pradesh,-0.018331783189991527
+pilot_2021_2025,distance_spline_and_hops,Meghalaya,-0.027880239921767417
+pilot_2021_2025,distance_spline_and_hops,Maharashtra,-0.023486485675915134
+pilot_2021_2025,distance_spline_and_hops,Manipur,-0.022612665524428678
+pilot_2021_2025,distance_spline_and_hops,Mizoram,-0.033273307785513795
+pilot_2021_2025,distance_spline_and_hops,Nagaland,-0.02432420717843998
+pilot_2021_2025,distance_spline_and_hops,Odisha,-0.011828103823173107
+pilot_2021_2025,distance_spline_and_hops,Punjab,-0.022561502065949045
+pilot_2021_2025,distance_spline_and_hops,Rajasthan,-0.019102443624596233
+pilot_2021_2025,distance_spline_and_hops,Sikkim,-0.03657054072360313
+pilot_2021_2025,distance_spline_and_hops,Tamil Nadu,-0.02313624717368487
+pilot_2021_2025,distance_spline_and_hops,Tripura,-0.024223060898210032
+pilot_2021_2025,distance_spline_and_hops,Uttar Pradesh,-0.015559950341270301
+pilot_2021_2025,distance_spline_and_hops,Uttarakhand,-0.0018347606213614846
+pilot_2021_2025,distance_spline_and_hops,NCT of Delhi,-0.026394821088520978
+pilot_2021_2025,interior_distance_spline,Andhra Pradesh,-0.03562569949870939
+pilot_2021_2025,interior_distance_spline,Arunachal Pradesh,-0.03383662467177268
+pilot_2021_2025,interior_distance_spline,Assam,-0.033829651599218934
+pilot_2021_2025,interior_distance_spline,Bihar,-0.044645221547643756
+pilot_2021_2025,interior_distance_spline,Chhattisgarh,-0.030996715907136787
+pilot_2021_2025,interior_distance_spline,Goa,-0.0371229184923601
+pilot_2021_2025,interior_distance_spline,Gujarat,-0.04127110776414813
+pilot_2021_2025,interior_distance_spline,Haryana,-0.036972645546713305
+pilot_2021_2025,interior_distance_spline,Himachal Pradesh,-0.02724218333841909
+pilot_2021_2025,interior_distance_spline,Jharkhand,-0.04087879008486264
+pilot_2021_2025,interior_distance_spline,Karnataka,-0.03887668047435535
+pilot_2021_2025,interior_distance_spline,Kerala,-0.03404903060344582
+pilot_2021_2025,interior_distance_spline,Madhya Pradesh,-0.031270354285232414
+pilot_2021_2025,interior_distance_spline,Meghalaya,-0.03912139275351964
+pilot_2021_2025,interior_distance_spline,Maharashtra,-0.03761930383646642
+pilot_2021_2025,interior_distance_spline,Manipur,-0.035934493987476654
+pilot_2021_2025,interior_distance_spline,Mizoram,-0.04417547494710256
+pilot_2021_2025,interior_distance_spline,Nagaland,-0.03166223908901913
+pilot_2021_2025,interior_distance_spline,Odisha,-0.03259540905131301
+pilot_2021_2025,interior_distance_spline,Punjab,-0.03832562638292329
+pilot_2021_2025,interior_distance_spline,Rajasthan,-0.03524975869519673
+pilot_2021_2025,interior_distance_spline,Sikkim,-0.040875654659762235
+pilot_2021_2025,interior_distance_spline,Tamil Nadu,-0.03523007477939143
+pilot_2021_2025,interior_distance_spline,Tripura,-0.04506800172666742
+pilot_2021_2025,interior_distance_spline,Uttar Pradesh,-0.03398428413625382
+pilot_2021_2025,interior_distance_spline,Uttarakhand,-0.01982094060346375
+pilot_2021_2025,interior_distance_spline,NCT of Delhi,-0.03957679598305451
+extended_2018_2025,endpoint_only,Andhra Pradesh,-0.03315199874423487
+extended_2018_2025,endpoint_only,Arunachal Pradesh,-0.026791280133613107
+extended_2018_2025,endpoint_only,Assam,-0.0325814944128135
+extended_2018_2025,endpoint_only,Bihar,-0.03593616234175647
+extended_2018_2025,endpoint_only,Chhattisgarh,-0.034367314688832855
+extended_2018_2025,endpoint_only,Goa,-0.03071837812250719
+extended_2018_2025,endpoint_only,Gujarat,-0.03309141789385399
+extended_2018_2025,endpoint_only,Haryana,-0.032552516243171035
+extended_2018_2025,endpoint_only,Himachal Pradesh,-0.03509495612291289
+extended_2018_2025,endpoint_only,Jharkhand,-0.03578842841747671
+extended_2018_2025,endpoint_only,Karnataka,-0.030977407433468464
+extended_2018_2025,endpoint_only,Kerala,-0.033763411086691585
+extended_2018_2025,endpoint_only,Madhya Pradesh,-0.03285432074549903
+extended_2018_2025,endpoint_only,Meghalaya,-0.03762248304351875
+extended_2018_2025,endpoint_only,Maharashtra,-0.03361107262906888
+extended_2018_2025,endpoint_only,Manipur,-0.03378031857677766
+extended_2018_2025,endpoint_only,Mizoram,-0.03969587135575399
+extended_2018_2025,endpoint_only,Nagaland,-0.027920688400602564
+extended_2018_2025,endpoint_only,Odisha,-0.03456382492512288
+extended_2018_2025,endpoint_only,Punjab,-0.03623134913497263
+extended_2018_2025,endpoint_only,Rajasthan,-0.03240999931694664
+extended_2018_2025,endpoint_only,Sikkim,-0.036976931530424445
+extended_2018_2025,endpoint_only,Tamil Nadu,-0.03144063844019142
+extended_2018_2025,endpoint_only,Tripura,-0.04006988195286445
+extended_2018_2025,endpoint_only,Uttar Pradesh,-0.034529777417641835
+extended_2018_2025,endpoint_only,Uttarakhand,-0.03500915867618655
+extended_2018_2025,endpoint_only,NCT of Delhi,-0.03386327672646188
+extended_2018_2025,pilot_hops,Andhra Pradesh,-0.024968413417897694
+extended_2018_2025,pilot_hops,Arunachal Pradesh,-0.019017563389532345
+extended_2018_2025,pilot_hops,Assam,-0.030243610129804754
+extended_2018_2025,pilot_hops,Bihar,-0.03439561329411888
+extended_2018_2025,pilot_hops,Chhattisgarh,-0.023541083529422212
+extended_2018_2025,pilot_hops,Goa,-0.028773855764097824
+extended_2018_2025,pilot_hops,Gujarat,-0.026805617506889614
+extended_2018_2025,pilot_hops,Haryana,-0.028770014410769162
+extended_2018_2025,pilot_hops,Himachal Pradesh,-0.014454707068207054
+extended_2018_2025,pilot_hops,Jharkhand,-0.030463876892932496
+extended_2018_2025,pilot_hops,Karnataka,-0.027593862997175447
+extended_2018_2025,pilot_hops,Kerala,-0.029178714919830807
+extended_2018_2025,pilot_hops,Madhya Pradesh,-0.024044510265131984
+extended_2018_2025,pilot_hops,Meghalaya,-0.03300713969977717
+extended_2018_2025,pilot_hops,Maharashtra,-0.026173555017182618
+extended_2018_2025,pilot_hops,Manipur,-0.030386886485378264
+extended_2018_2025,pilot_hops,Mizoram,-0.041354598764207405
+extended_2018_2025,pilot_hops,Nagaland,-0.025732873965126985
+extended_2018_2025,pilot_hops,Odisha,-0.02411284928493299
+extended_2018_2025,pilot_hops,Punjab,-0.02851486197173604
+extended_2018_2025,pilot_hops,Rajasthan,-0.025208140671008794
+extended_2018_2025,pilot_hops,Sikkim,-0.030020513995123493
+extended_2018_2025,pilot_hops,Tamil Nadu,-0.02441121451496986
+extended_2018_2025,pilot_hops,Tripura,-0.03195471784952056
+extended_2018_2025,pilot_hops,Uttar Pradesh,-0.020434768580954023
+extended_2018_2025,pilot_hops,Uttarakhand,-0.011648063302930238
+extended_2018_2025,pilot_hops,NCT of Delhi,-0.03138624709367688
+extended_2018_2025,log_distance,Andhra Pradesh,-0.015002837992177902
+extended_2018_2025,log_distance,Arunachal Pradesh,-0.009623888888674778
+extended_2018_2025,log_distance,Assam,-0.016363157942019493
+extended_2018_2025,log_distance,Bihar,-0.021937689644615673
+extended_2018_2025,log_distance,Chhattisgarh,-0.011199754777560278
+extended_2018_2025,log_distance,Goa,-0.019920375639659094
+extended_2018_2025,log_distance,Gujarat,-0.01278645780474862
+extended_2018_2025,log_distance,Haryana,-0.01652608414243903
+extended_2018_2025,log_distance,Himachal Pradesh,-0.0020945006165710264
+extended_2018_2025,log_distance,Jharkhand,-0.021344801112194552
+extended_2018_2025,log_distance,Karnataka,-0.01770592415238232
+extended_2018_2025,log_distance,Kerala,-0.018380430161735458
+extended_2018_2025,log_distance,Madhya Pradesh,-0.012611436138535909
+extended_2018_2025,log_distance,Meghalaya,-0.022941031652717526
+extended_2018_2025,log_distance,Maharashtra,-0.01581179384956641
+extended_2018_2025,log_distance,Manipur,-0.018924280994615274
+extended_2018_2025,log_distance,Mizoram,-0.021304698216747596
+extended_2018_2025,log_distance,Nagaland,-0.014496733104757896
+extended_2018_2025,log_distance,Odisha,-0.014663548567306393
+extended_2018_2025,log_distance,Punjab,-0.016037762825433767
+extended_2018_2025,log_distance,Rajasthan,-0.014638554597440942
+extended_2018_2025,log_distance,Sikkim,-0.018441443882230738
+extended_2018_2025,log_distance,Tamil Nadu,-0.014260414911694204
+extended_2018_2025,log_distance,Tripura,-0.023090025243179973
+extended_2018_2025,log_distance,Uttar Pradesh,-0.013577284605792826
+extended_2018_2025,log_distance,Uttarakhand,0.0029018708740969727
+extended_2018_2025,log_distance,NCT of Delhi,-0.019693334045755868
+extended_2018_2025,distance_spline,Andhra Pradesh,-0.01898750428239692
+extended_2018_2025,distance_spline,Arunachal Pradesh,-0.014185347361250109
+extended_2018_2025,distance_spline,Assam,-0.019945284988128
+extended_2018_2025,distance_spline,Bihar,-0.027146480598927762
+extended_2018_2025,distance_spline,Chhattisgarh,-0.011905922473667072
+extended_2018_2025,distance_spline,Goa,-0.022210566417144435
+extended_2018_2025,distance_spline,Gujarat,-0.020548322206922008
+extended_2018_2025,distance_spline,Haryana,-0.02340558953617459
+extended_2018_2025,distance_spline,Himachal Pradesh,-0.0072825545585030165
+extended_2018_2025,distance_spline,Jharkhand,-0.024950403966635795
+extended_2018_2025,distance_spline,Karnataka,-0.02023119338531784
+extended_2018_2025,distance_spline,Kerala,-0.021334616262459496
+extended_2018_2025,distance_spline,Madhya Pradesh,-0.015314101587717087
+extended_2018_2025,distance_spline,Meghalaya,-0.027562909346461755
+extended_2018_2025,distance_spline,Maharashtra,-0.020457186942672817
+extended_2018_2025,distance_spline,Manipur,-0.021630374400031974
+extended_2018_2025,distance_spline,Mizoram,-0.02777292744229584
+extended_2018_2025,distance_spline,Nagaland,-0.017559568338062603
+extended_2018_2025,distance_spline,Odisha,-0.01905296355465288
+extended_2018_2025,distance_spline,Punjab,-0.021648425721685738
+extended_2018_2025,distance_spline,Rajasthan,-0.018778518833757484
+extended_2018_2025,distance_spline,Sikkim,-0.024333976283123348
+extended_2018_2025,distance_spline,Tamil Nadu,-0.01876826653302036
+extended_2018_2025,distance_spline,Tripura,-0.027636992709168542
+extended_2018_2025,distance_spline,Uttar Pradesh,-0.016491502502338263
+extended_2018_2025,distance_spline,Uttarakhand,-0.0008332750185999486
+extended_2018_2025,distance_spline,NCT of Delhi,-0.027162213108154348
+extended_2018_2025,distance_spline_and_hops,Andhra Pradesh,-0.027201311427718856
+extended_2018_2025,distance_spline_and_hops,Arunachal Pradesh,-0.01933464273020899
+extended_2018_2025,distance_spline_and_hops,Assam,-0.026667779919858657
+extended_2018_2025,distance_spline_and_hops,Bihar,-0.03337527193910568
+extended_2018_2025,distance_spline_and_hops,Chhattisgarh,-0.01889414453986585
+extended_2018_2025,distance_spline_and_hops,Goa,-0.02757574832380817
+extended_2018_2025,distance_spline_and_hops,Gujarat,-0.025886068694824394
+extended_2018_2025,distance_spline_and_hops,Haryana,-0.03081142524216579
+extended_2018_2025,distance_spline_and_hops,Himachal Pradesh,-0.01402888163847465
+extended_2018_2025,distance_spline_and_hops,Jharkhand,-0.030007944405994743
+extended_2018_2025,distance_spline_and_hops,Karnataka,-0.025957126037905665
+extended_2018_2025,distance_spline_and_hops,Kerala,-0.026998988118849786
+extended_2018_2025,distance_spline_and_hops,Madhya Pradesh,-0.020386097864582484
+extended_2018_2025,distance_spline_and_hops,Meghalaya,-0.033031318063787146
+extended_2018_2025,distance_spline_and_hops,Maharashtra,-0.026439797925014732
+extended_2018_2025,distance_spline_and_hops,Manipur,-0.02695547385056968
+extended_2018_2025,distance_spline_and_hops,Mizoram,-0.03562960468521248
+extended_2018_2025,distance_spline_and_hops,Nagaland,-0.024990260473363415
+extended_2018_2025,distance_spline_and_hops,Odisha,-0.02503693189678933
+extended_2018_2025,distance_spline_and_hops,Punjab,-0.029006633677717397
+extended_2018_2025,distance_spline_and_hops,Rajasthan,-0.025562374326624438
+extended_2018_2025,distance_spline_and_hops,Sikkim,-0.03332760634756608
+extended_2018_2025,distance_spline_and_hops,Tamil Nadu,-0.026657168239145934
+extended_2018_2025,distance_spline_and_hops,Tripura,-0.030235315910735985
+extended_2018_2025,distance_spline_and_hops,Uttar Pradesh,-0.020666244615545122
+extended_2018_2025,distance_spline_and_hops,Uttarakhand,-0.009571177464493713
+extended_2018_2025,distance_spline_and_hops,NCT of Delhi,-0.03308445881066063
+extended_2018_2025,interior_distance_spline,Andhra Pradesh,-0.020718915190692726
+extended_2018_2025,interior_distance_spline,Arunachal Pradesh,-0.01601685180037
+extended_2018_2025,interior_distance_spline,Assam,-0.01894061216812544
+extended_2018_2025,interior_distance_spline,Bihar,-0.029357337644145828
+extended_2018_2025,interior_distance_spline,Chhattisgarh,-0.013856753663608454
+extended_2018_2025,interior_distance_spline,Goa,-0.024451180979307645
+extended_2018_2025,interior_distance_spline,Gujarat,-0.021499979397683402
+extended_2018_2025,interior_distance_spline,Haryana,-0.023917745321081707
+extended_2018_2025,interior_distance_spline,Himachal Pradesh,-0.009507194185995724
+extended_2018_2025,interior_distance_spline,Jharkhand,-0.02553047786389195
+extended_2018_2025,interior_distance_spline,Karnataka,-0.022299439461395322
+extended_2018_2025,interior_distance_spline,Kerala,-0.022545106111550292
+extended_2018_2025,interior_distance_spline,Madhya Pradesh,-0.01683140737260222
+extended_2018_2025,interior_distance_spline,Meghalaya,-0.02733884431890807
+extended_2018_2025,interior_distance_spline,Maharashtra,-0.022502271464326304
+extended_2018_2025,interior_distance_spline,Manipur,-0.023453728714076735
+extended_2018_2025,interior_distance_spline,Mizoram,-0.030464953317756515
+extended_2018_2025,interior_distance_spline,Nagaland,-0.017846908318189747
+extended_2018_2025,interior_distance_spline,Odisha,-0.019691908596956298
+extended_2018_2025,interior_distance_spline,Punjab,-0.022601487246173245
+extended_2018_2025,interior_distance_spline,Rajasthan,-0.02016182219478165
+extended_2018_2025,interior_distance_spline,Sikkim,-0.024678822556307732
+extended_2018_2025,interior_distance_spline,Tamil Nadu,-0.020177016245842855
+extended_2018_2025,interior_distance_spline,Tripura,-0.02920309670835633
+extended_2018_2025,interior_distance_spline,Uttar Pradesh,-0.01785973559705816
+extended_2018_2025,interior_distance_spline,Uttarakhand,-0.004335093796201462
+extended_2018_2025,interior_distance_spline,NCT of Delhi,-0.027638343461407897
+extended_without_2025,endpoint_only,Andhra Pradesh,-0.027983822891888246
+extended_without_2025,endpoint_only,Arunachal Pradesh,-0.023330431016888756
+extended_without_2025,endpoint_only,Assam,-0.02503762563162451
+extended_without_2025,endpoint_only,Bihar,-0.03226454437900512
+extended_without_2025,endpoint_only,Chhattisgarh,-0.031961965160385235
+extended_without_2025,endpoint_only,Goa,-0.02648046468143414
+extended_without_2025,endpoint_only,Gujarat,-0.028524362700012944
+extended_without_2025,endpoint_only,Haryana,-0.028223137187705402
+extended_without_2025,endpoint_only,Himachal Pradesh,-0.030682979882799805
+extended_without_2025,endpoint_only,Jharkhand,-0.032634890856869984
+extended_without_2025,endpoint_only,Karnataka,-0.025667637294871253
+extended_without_2025,endpoint_only,Kerala,-0.029038693498808773
+extended_without_2025,endpoint_only,Madhya Pradesh,-0.02927099462554538
+extended_without_2025,endpoint_only,Meghalaya,-0.03512877646894518
+extended_without_2025,endpoint_only,Maharashtra,-0.02822007365355295
+extended_without_2025,endpoint_only,Manipur,-0.03362030407791403
+extended_without_2025,endpoint_only,Mizoram,-0.03944102755769501
+extended_without_2025,endpoint_only,Nagaland,-0.025727407621741482
+extended_without_2025,endpoint_only,Odisha,-0.031238511533327074
+extended_without_2025,endpoint_only,Punjab,-0.03127231893817515
+extended_without_2025,endpoint_only,Rajasthan,-0.028062829326926855
+extended_without_2025,endpoint_only,Sikkim,-0.03243049397417241
+extended_without_2025,endpoint_only,Tamil Nadu,-0.026102620459770177
+extended_without_2025,endpoint_only,Tripura,-0.035200697359280435
+extended_without_2025,endpoint_only,Uttar Pradesh,-0.029883134835489523
+extended_without_2025,endpoint_only,Uttarakhand,-0.03056467206047674
+extended_without_2025,endpoint_only,NCT of Delhi,-0.029714899975791652
+extended_without_2025,pilot_hops,Andhra Pradesh,-0.012735965238948384
+extended_without_2025,pilot_hops,Arunachal Pradesh,-0.0032005829556480325
+extended_without_2025,pilot_hops,Assam,-0.021487456259688134
+extended_without_2025,pilot_hops,Bihar,-0.025491140603658792
+extended_without_2025,pilot_hops,Chhattisgarh,-0.01706988802817769
+extended_without_2025,pilot_hops,Goa,-0.018805058872026072
+extended_without_2025,pilot_hops,Gujarat,-0.015663168151466324
+extended_without_2025,pilot_hops,Haryana,-0.018878292847673544
+extended_without_2025,pilot_hops,Himachal Pradesh,-0.001956436579728171
+extended_without_2025,pilot_hops,Jharkhand,-0.022580109536028938
+extended_without_2025,pilot_hops,Karnataka,-0.01614769374932783
+extended_without_2025,pilot_hops,Kerala,-0.018529965374952273
+extended_without_2025,pilot_hops,Madhya Pradesh,-0.013856803347938276
+extended_without_2025,pilot_hops,Meghalaya,-0.025330829909360024
+extended_without_2025,pilot_hops,Maharashtra,-0.01415405900296153
+extended_without_2025,pilot_hops,Manipur,-0.02399825288858304
+extended_without_2025,pilot_hops,Mizoram,-0.03721534966323254
+extended_without_2025,pilot_hops,Nagaland,-0.013259303137853019
+extended_without_2025,pilot_hops,Odisha,-0.01591682966564137
+extended_without_2025,pilot_hops,Punjab,-0.018325985260536748
+extended_without_2025,pilot_hops,Rajasthan,-0.013964723997465496
+extended_without_2025,pilot_hops,Sikkim,-0.017233165595693944
+extended_without_2025,pilot_hops,Tamil Nadu,-0.013408805560350866
+extended_without_2025,pilot_hops,Tripura,-0.019311126271212672
+extended_without_2025,pilot_hops,Uttar Pradesh,-0.00746441671458162
+extended_without_2025,pilot_hops,Uttarakhand,-0.004301656405101829
+extended_without_2025,pilot_hops,NCT of Delhi,-0.020707378907901235
+extended_without_2025,log_distance,Andhra Pradesh,-0.0020293271769460915
+extended_without_2025,log_distance,Arunachal Pradesh,0.005460222242083935
+extended_without_2025,log_distance,Assam,-0.004213202932357112
+extended_without_2025,log_distance,Bihar,-0.011467144781439169
+extended_without_2025,log_distance,Chhattisgarh,-0.0028246738566694877
+extended_without_2025,log_distance,Goa,-0.008928080334809081
+extended_without_2025,log_distance,Gujarat,0.0006129952079703245
+extended_without_2025,log_distance,Haryana,-0.005648224182478156
+extended_without_2025,log_distance,Himachal Pradesh,0.010622825355855157
+extended_without_2025,log_distance,Jharkhand,-0.012593906952851504
+extended_without_2025,log_distance,Karnataka,-0.0030725423383344687
+extended_without_2025,log_distance,Kerala,-0.00660919941247436
+extended_without_2025,log_distance,Madhya Pradesh,-0.0008243281971257694
+extended_without_2025,log_distance,Meghalaya,-0.015226669527866037
+extended_without_2025,log_distance,Maharashtra,-0.0024147247281001115
+extended_without_2025,log_distance,Manipur,-0.011311416208138336
+extended_without_2025,log_distance,Mizoram,-0.015137299364528331
+extended_without_2025,log_distance,Nagaland,-0.0021792175916720427
+extended_without_2025,log_distance,Odisha,-0.003693042409088864
+extended_without_2025,log_distance,Punjab,-0.0038968677411815775
+extended_without_2025,log_distance,Rajasthan,-0.002131731250813713
+extended_without_2025,log_distance,Sikkim,-0.005017333942894482
+extended_without_2025,log_distance,Tamil Nadu,-0.0031185885350993175
+extended_without_2025,log_distance,Tripura,-0.010368606525407852
+extended_without_2025,log_distance,Uttar Pradesh,-6.595258583546523e-06
+extended_without_2025,log_distance,Uttarakhand,0.011822314916750492
+extended_without_2025,log_distance,NCT of Delhi,-0.008001874816999351
+extended_without_2025,distance_spline,Andhra Pradesh,-0.00614461902992176
+extended_without_2025,distance_spline,Arunachal Pradesh,0.0006252014710319857
+extended_without_2025,distance_spline,Assam,-0.007734128794728201
+extended_without_2025,distance_spline,Bihar,-0.016317581261110194
+extended_without_2025,distance_spline,Chhattisgarh,-0.0032794749470491276
+extended_without_2025,distance_spline,Goa,-0.011092470590068315
+extended_without_2025,distance_spline,Gujarat,-0.006659328223674956
+extended_without_2025,distance_spline,Haryana,-0.013407231826010153
+extended_without_2025,distance_spline,Himachal Pradesh,0.0058456549714084784
+extended_without_2025,distance_spline,Jharkhand,-0.01579103953233965
+extended_without_2025,distance_spline,Karnataka,-0.005678520800102746
+extended_without_2025,distance_spline,Kerala,-0.009537668204093042
+extended_without_2025,distance_spline,Madhya Pradesh,-0.003516708377759014
+extended_without_2025,distance_spline,Meghalaya,-0.019661118044610335
+extended_without_2025,distance_spline,Maharashtra,-0.0071777125532413695
+extended_without_2025,distance_spline,Manipur,-0.014045591147744323
+extended_without_2025,distance_spline,Mizoram,-0.02137337857251764
+extended_without_2025,distance_spline,Nagaland,-0.0053607905521902465
+extended_without_2025,distance_spline,Odisha,-0.007502903264863579
+extended_without_2025,distance_spline,Punjab,-0.009423329770991957
+extended_without_2025,distance_spline,Rajasthan,-0.0061895393783078685
+extended_without_2025,distance_spline,Sikkim,-0.010878583548380252
+extended_without_2025,distance_spline,Tamil Nadu,-0.007258504045964805
+extended_without_2025,distance_spline,Tripura,-0.01455849718230505
+extended_without_2025,distance_spline,Uttar Pradesh,-0.0029716615513253756
+extended_without_2025,distance_spline,Uttarakhand,0.007865468891291779
+extended_without_2025,distance_spline,NCT of Delhi,-0.016128491368960742
+extended_without_2025,distance_spline_and_hops,Andhra Pradesh,-0.01536620443731481
+extended_without_2025,distance_spline_and_hops,Arunachal Pradesh,-0.003412949558493802
+extended_without_2025,distance_spline_and_hops,Assam,-0.017669808222157614
+extended_without_2025,distance_spline_and_hops,Bihar,-0.022776816829049397
+extended_without_2025,distance_spline_and_hops,Chhattisgarh,-0.011317711868686266
+extended_without_2025,distance_spline_and_hops,Goa,-0.01657331019354333
+extended_without_2025,distance_spline_and_hops,Gujarat,-0.012496094840427248
+extended_without_2025,distance_spline_and_hops,Haryana,-0.021159618115813628
+extended_without_2025,distance_spline_and_hops,Himachal Pradesh,-0.0007779834506990349
+extended_without_2025,distance_spline_and_hops,Jharkhand,-0.021307921736106756
+extended_without_2025,distance_spline_and_hops,Karnataka,-0.01295003275192228
+extended_without_2025,distance_spline_and_hops,Kerala,-0.015073372875886823
+extended_without_2025,distance_spline_and_hops,Madhya Pradesh,-0.009893982929002192
+extended_without_2025,distance_spline_and_hops,Meghalaya,-0.024591194971496606
+extended_without_2025,distance_spline_and_hops,Maharashtra,-0.013227691140968084
+extended_without_2025,distance_spline_and_hops,Manipur,-0.018793673882007082
+extended_without_2025,distance_spline_and_hops,Mizoram,-0.02921368001783431
+extended_without_2025,distance_spline_and_hops,Nagaland,-0.011608948649331525
+extended_without_2025,distance_spline_and_hops,Odisha,-0.015668049224283907
+extended_without_2025,distance_spline_and_hops,Punjab,-0.018509155825372308
+extended_without_2025,distance_spline_and_hops,Rajasthan,-0.014075131409635443
+extended_without_2025,distance_spline_and_hops,Sikkim,-0.020548820391166473
+extended_without_2025,distance_spline_and_hops,Tamil Nadu,-0.015253430187615219
+extended_without_2025,distance_spline_and_hops,Tripura,-0.016466773840025442
+extended_without_2025,distance_spline_and_hops,Uttar Pradesh,-0.006765466465856451
+extended_without_2025,distance_spline_and_hops,Uttarakhand,-0.0031650017721974954
+extended_without_2025,distance_spline_and_hops,NCT of Delhi,-0.022371358952380408
+extended_without_2025,interior_distance_spline,Andhra Pradesh,-0.009902542798948411
+extended_without_2025,interior_distance_spline,Arunachal Pradesh,-0.0027947502627305052
+extended_without_2025,interior_distance_spline,Assam,-0.007092645347700986
+extended_without_2025,interior_distance_spline,Bihar,-0.020853605055902842
+extended_without_2025,interior_distance_spline,Chhattisgarh,-0.007014095768769024
+extended_without_2025,interior_distance_spline,Goa,-0.015495355248339464
+extended_without_2025,interior_distance_spline,Gujarat,-0.009830260728529367
+extended_without_2025,interior_distance_spline,Haryana,-0.015601715097769633
+extended_without_2025,interior_distance_spline,Himachal Pradesh,0.0014128533789401878
+extended_without_2025,interior_distance_spline,Jharkhand,-0.017915698778938546
+extended_without_2025,interior_distance_spline,Karnataka,-0.009700053827889557
+extended_without_2025,interior_distance_spline,Kerala,-0.012732932092146286
+extended_without_2025,interior_distance_spline,Madhya Pradesh,-0.006646611998335807
+extended_without_2025,interior_distance_spline,Meghalaya,-0.021794499164896692
+extended_without_2025,interior_distance_spline,Maharashtra,-0.011243914320582495
+extended_without_2025,interior_distance_spline,Manipur,-0.017732213759927087
+extended_without_2025,interior_distance_spline,Mizoram,-0.02610411853786542
+extended_without_2025,interior_distance_spline,Nagaland,-0.0070166755732288455
+extended_without_2025,interior_distance_spline,Odisha,-0.010379202666336122
+extended_without_2025,interior_distance_spline,Punjab,-0.012294505362512989
+extended_without_2025,interior_distance_spline,Rajasthan,-0.009499697142028776
+extended_without_2025,interior_distance_spline,Sikkim,-0.013202621201521247
+extended_without_2025,interior_distance_spline,Tamil Nadu,-0.010378828359537106
+extended_without_2025,interior_distance_spline,Tripura,-0.017994768560856446
+extended_without_2025,interior_distance_spline,Uttar Pradesh,-0.006399406110637377
+extended_without_2025,interior_distance_spline,Uttarakhand,0.0026256439563005934
+extended_without_2025,interior_distance_spline,NCT of Delhi,-0.018558851792434286

@@ -1,0 +1,129 @@
+date,source_file,pdf_page,source_row_number,source_label,unit,suspected,blood_samples,positive_igm,positive_ns1,positive_total,deaths
+2023-02-14,ictsource_20230214.pdf,1,1,Bangaluru (U),district_525,12,6,3,0,3,0
+2023-02-14,ictsource_20230214.pdf,1,2,Bangaluru (R),district_526,102,102,9,0,9,0
+2023-02-14,ictsource_20230214.pdf,1,3,Ramanagar,district_631,735,389,0,8,8,0
+2023-02-14,ictsource_20230214.pdf,1,4,Kolar,district_542,207,23,12,1,13,0
+2023-02-14,ictsource_20230214.pdf,1,5,Chikkaballapura,district_630,496,112,8,0,8,0
+2023-02-14,ictsource_20230214.pdf,1,6,Tumakuru,district_548,828,410,19,3,22,0
+2023-02-14,ictsource_20230214.pdf,1,7,Chitradurga,district_533,489,392,11,10,21,0
+2023-02-14,ictsource_20230214.pdf,1,8,Davanagere,district_535,331,260,10,0,10,0
+2023-02-14,ictsource_20230214.pdf,1,9,Shivamogga,district_547,375,375,19,1,20,0
+2023-02-14,ictsource_20230214.pdf,1,10,Belagavi,district_527,0,0,0,0,0,0
+2023-02-14,ictsource_20230214.pdf,1,11,Vijayapura,district_530,336,239,10,7,17,0
+2023-02-14,ictsource_20230214.pdf,1,12,Bagalkote,district_524,236,236,17,6,23,0
+2023-02-14,ictsource_20230214.pdf,1,13,Dharwada,district_536,140,139,11,3,14,0
+2023-02-14,ictsource_20230214.pdf,1,14,Gadag,district_537,168,168,1,9,10,0
+2023-02-14,ictsource_20230214.pdf,1,15,Haveri,district_540,128,128,3,5,8,0
+2023-02-14,ictsource_20230214.pdf,1,16,Uttara kannada,district_550,42,36,2,0,2,0
+2023-02-14,ictsource_20230214.pdf,1,17,Kalaburagi,district_538,374,52,1,1,2,0
+2023-02-14,ictsource_20230214.pdf,1,18,Yadageri,district_635,582,340,10,7,17,0
+2023-02-14,ictsource_20230214.pdf,1,19,Bidar,district_529,109,109,0,0,0,0
+2023-02-14,ictsource_20230214.pdf,1,20,Ballari,district_528,231,231,10,6,16,0
+2023-02-14,ictsource_20230214.pdf,1,21,Vijaya nagar,district_738,51,51,12,0,12,0
+2023-02-14,ictsource_20230214.pdf,1,22,Raichur,district_546,179,179,1,5,6,0
+2023-02-14,ictsource_20230214.pdf,1,23,Koppal,district_543,283,283,11,0,11,0
+2023-02-14,ictsource_20230214.pdf,1,24,Mysuru,district_545,466,466,46,0,46,0
+2023-02-14,ictsource_20230214.pdf,1,25,Chamarajanagar,district_531,118,84,3,2,5,0
+2023-02-14,ictsource_20230214.pdf,1,26,Mandya,district_544,137,137,16,0,16,0
+2023-02-14,ictsource_20230214.pdf,1,27,Hassan,district_539,158,129,3,14,17,0
+2023-02-14,ictsource_20230214.pdf,1,28,Dakshina Kannada,district_534,644,251,3,5,8,0
+2023-02-14,ictsource_20230214.pdf,1,29,Udupi,district_549,257,257,13,1,14,0
+2023-02-14,ictsource_20230214.pdf,1,30,Chikkamagaluru,district_532,260,250,2,1,3,0
+2023-02-14,ictsource_20230214.pdf,1,31,Kodagu,district_541,202,202,3,3,6,0
+2023-02-14,ictsource_20230214.pdf,1,32,Bangaluru City (BBMP),ulb_276600,1567,512,181,81,262,0
+2023-10-26,ictsource_20231026.pdf,1,1,Bangaluru (U),district_525,413,196,46,2,48,0
+2023-10-26,ictsource_20231026.pdf,1,2,Bangaluru (R),district_526,840,688,26,30,56,0
+2023-10-26,ictsource_20231026.pdf,1,3,Ramanagar,district_631,2848,1804,12,64,76,0
+2023-10-26,ictsource_20231026.pdf,1,4,Kolar,district_542,4634,1358,118,27,145,0
+2023-10-26,ictsource_20231026.pdf,1,5,Chikkaballapura,district_630,4031,1480,77,60,137,0
+2023-10-26,ictsource_20231026.pdf,1,6,Tumakuru,district_548,5840,2944,122,118,240,1
+2023-10-26,ictsource_20231026.pdf,1,7,Chitradurga,district_533,2525,2145,75,139,214,0
+2023-10-26,ictsource_20231026.pdf,1,8,Davanagere,district_535,4048,2749,115,75,190,0
+2023-10-26,ictsource_20231026.pdf,1,9,Shivamogga,district_547,9678,4569,175,144,319,0
+2023-10-26,ictsource_20231026.pdf,1,10,Belagavi,district_527,6698,2934,160,32,192,0
+2023-10-26,ictsource_20231026.pdf,1,11,Vijayapura,district_530,4414,2362,151,68,219,0
+2023-10-26,ictsource_20231026.pdf,1,12,Bagalkote,district_524,1508,1481,76,20,96,0
+2023-10-26,ictsource_20231026.pdf,1,13,Dharwada,district_536,1637,1537,125,41,166,0
+2023-10-26,ictsource_20231026.pdf,1,14,Gadag,district_537,2054,1558,4,105,109,0
+2023-10-26,ictsource_20231026.pdf,1,15,Haveri,district_540,4631,1440,56,68,124,0
+2023-10-26,ictsource_20231026.pdf,1,16,Uttara kannada,district_550,522,371,36,11,47,0
+2023-10-26,ictsource_20231026.pdf,1,17,Kalaburagi,district_538,24141,3333,249,188,437,0
+2023-10-26,ictsource_20231026.pdf,1,18,Yadageri,district_635,2999,2255,39,41,80,0
+2023-10-26,ictsource_20231026.pdf,1,19,Bidar,district_529,1764,1764,60,40,100,0
+2023-10-26,ictsource_20231026.pdf,1,20,Ballari,district_528,3588,3212,121,17,138,0
+2023-10-26,ictsource_20231026.pdf,1,21,Vijaya nagar,district_738,1046,626,63,9,72,0
+2023-10-26,ictsource_20231026.pdf,1,22,Raichur,district_546,1833,1833,14,34,48,0
+2023-10-26,ictsource_20231026.pdf,1,23,Koppal,district_543,2350,2332,86,36,122,0
+2023-10-26,ictsource_20231026.pdf,1,24,Mysuru,district_545,6181,6181,545,17,562,0
+2023-10-26,ictsource_20231026.pdf,1,25,Chamarajanagar,district_531,1743,1284,7,163,170,0
+2023-10-26,ictsource_20231026.pdf,1,26,Mandya,district_544,2596,952,107,53,160,0
+2023-10-26,ictsource_20231026.pdf,1,27,Hassan,district_539,4010,1730,40,161,201,1
+2023-10-26,ictsource_20231026.pdf,1,28,Dakshina Kannada,district_534,7792,3008,123,220,343,0
+2023-10-26,ictsource_20231026.pdf,1,29,Udupi,district_549,3941,3941,358,251,609,2
+2023-10-26,ictsource_20231026.pdf,1,30,Chikkamagaluru,district_532,3152,2868,34,177,211,0
+2023-10-26,ictsource_20231026.pdf,1,31,Kodagu,district_541,1969,1969,40,86,126,1
+2023-10-26,ictsource_20231026.pdf,1,32,Bangaluru City (BBMP),ulb_276600,39761,24102,1733,4723,6456,4
+2024-04-23,ictsource_20240423.pdf,1,1,Bangaluru (U),district_525,160,34,10,0,10,0
+2024-04-23,ictsource_20240423.pdf,1,2,Bangaluru (R),district_526,133,133,5,1,6,0
+2024-04-23,ictsource_20240423.pdf,1,3,Ramanagar,district_631,1431,461,1,28,29,0
+2024-04-23,ictsource_20240423.pdf,1,4,Kolar,district_542,656,329,16,5,21,0
+2024-04-23,ictsource_20240423.pdf,1,5,Chikkaballapura,district_630,1130,461,18,27,45,0
+2024-04-23,ictsource_20240423.pdf,1,6,Tumakuru,district_548,1930,968,40,74,114,0
+2024-04-23,ictsource_20240423.pdf,1,7,Chitradurga,district_533,1480,1206,45,121,166,0
+2024-04-23,ictsource_20240423.pdf,1,8,Davanagere,district_535,1051,720,42,41,83,0
+2024-04-23,ictsource_20240423.pdf,1,9,Shivamogga,district_547,5193,2088,39,119,158,0
+2024-04-23,ictsource_20240423.pdf,1,10,Belagavi,district_527,1504,656,38,18,56,0
+2024-04-23,ictsource_20240423.pdf,1,11,Vijayapura,district_530,1403,811,56,45,101,0
+2024-04-23,ictsource_20240423.pdf,1,12,Bagalkote,district_524,452,398,23,7,30,0
+2024-04-23,ictsource_20240423.pdf,1,13,Dharwada,district_536,538,520,43,3,46,0
+2024-04-23,ictsource_20240423.pdf,1,14,Gadag,district_537,694,530,7,20,27,0
+2024-04-23,ictsource_20240423.pdf,1,15,Haveri,district_540,1525,305,20,29,49,0
+2024-04-23,ictsource_20240423.pdf,1,16,Uttara kannada,district_550,474,470,13,21,34,0
+2024-04-23,ictsource_20240423.pdf,1,17,Kalaburagi,district_538,6380,856,97,0,97,0
+2024-04-23,ictsource_20240423.pdf,1,18,Yadageri,district_635,534,354,1,0,1,0
+2024-04-23,ictsource_20240423.pdf,1,19,Bidar,district_529,414,414,2,17,19,0
+2024-04-23,ictsource_20240423.pdf,1,20,Ballari,district_528,1551,1228,31,8,39,0
+2024-04-23,ictsource_20240423.pdf,1,21,Vijaya nagar,district_738,29,26,9,1,10,0
+2024-04-23,ictsource_20240423.pdf,1,22,Raichur,district_546,226,226,4,6,10,0
+2024-04-23,ictsource_20240423.pdf,1,23,Koppal,district_543,1130,1065,54,20,74,0
+2024-04-23,ictsource_20240423.pdf,1,24,Mysuru,district_545,1442,371,162,8,170,0
+2024-04-23,ictsource_20240423.pdf,1,25,Chamarajanagar,district_531,591,464,0,40,40,0
+2024-04-23,ictsource_20240423.pdf,1,26,Mandya,district_544,1838,1002,55,58,113,0
+2024-04-23,ictsource_20240423.pdf,1,27,Hassan,district_539,1707,641,5,90,95,0
+2024-04-23,ictsource_20240423.pdf,1,28,Dakshina Kannada,district_534,1686,808,71,47,118,0
+2024-04-23,ictsource_20240423.pdf,1,29,Udupi,district_549,961,961,45,14,59,0
+2024-04-23,ictsource_20240423.pdf,1,30,Chikkamagaluru,district_532,503,348,9,53,62,0
+2024-04-23,ictsource_20240423.pdf,1,31,Kodagu,district_541,326,326,11,20,31,0
+2024-04-23,ictsource_20240423.pdf,1,32,Bangaluru City (BBMP),ulb_276600,2440,2150,221,314,535,0
+2024-04-29,ictsource_20240429.pdf,1,1,Bangaluru (U),district_525,160,34,10,0,10,0
+2024-04-29,ictsource_20240429.pdf,1,2,Bangaluru (R),district_526,144,144,5,1,6,0
+2024-04-29,ictsource_20240429.pdf,1,3,Ramanagar,district_631,1643,536,1,32,33,0
+2024-04-29,ictsource_20240429.pdf,1,4,Kolar,district_542,656,329,16,5,21,0
+2024-04-29,ictsource_20240429.pdf,1,5,Chikkaballapura,district_630,1130,461,18,27,45,0
+2024-04-29,ictsource_20240429.pdf,1,6,Tumakuru,district_548,1972,989,41,74,115,0
+2024-04-29,ictsource_20240429.pdf,1,7,Chitradurga,district_533,1532,1244,46,125,171,0
+2024-04-29,ictsource_20240429.pdf,1,8,Davanagere,district_535,1093,749,43,44,87,0
+2024-04-29,ictsource_20240429.pdf,1,9,Shivamogga,district_547,5506,2231,43,127,170,0
+2024-04-29,ictsource_20240429.pdf,1,10,Belagavi,district_527,1989,845,47,28,75,0
+2024-04-29,ictsource_20240429.pdf,1,11,Vijayapura,district_530,1489,878,62,49,111,0
+2024-04-29,ictsource_20240429.pdf,1,12,Bagalkote,district_524,456,402,24,7,31,0
+2024-04-29,ictsource_20240429.pdf,1,13,Dharwada,district_536,538,520,43,3,46,0
+2024-04-29,ictsource_20240429.pdf,1,14,Gadag,district_537,722,558,7,22,29,0
+2024-04-29,ictsource_20240429.pdf,1,15,Haveri,district_540,1970,394,26,38,64,0
+2024-04-29,ictsource_20240429.pdf,1,16,Uttara kannada,district_550,474,470,13,21,34,0
+2024-04-29,ictsource_20240429.pdf,1,17,Kalaburagi,district_538,7207,970,108,0,108,0
+2024-04-29,ictsource_20240429.pdf,1,18,Yadageri,district_635,534,354,1,0,1,0
+2024-04-29,ictsource_20240429.pdf,1,19,Bidar,district_529,448,448,4,19,23,0
+2024-04-29,ictsource_20240429.pdf,1,20,Ballari,district_528,1763,1438,33,9,42,0
+2024-04-29,ictsource_20240429.pdf,1,21,Vijaya nagar,district_738,31,28,10,1,11,0
+2024-04-29,ictsource_20240429.pdf,1,22,Raichur,district_546,226,226,4,6,10,0
+2024-04-29,ictsource_20240429.pdf,1,23,Koppal,district_543,1182,1117,54,22,76,0
+2024-04-29,ictsource_20240429.pdf,1,24,Mysuru,district_545,1442,371,162,8,170,0
+2024-04-29,ictsource_20240429.pdf,1,25,Chamarajanagar,district_531,591,464,0,40,40,0
+2024-04-29,ictsource_20240429.pdf,1,26,Mandya,district_544,1838,1002,55,58,113,0
+2024-04-29,ictsource_20240429.pdf,1,27,Hassan,district_539,2050,718,5,99,104,0
+2024-04-29,ictsource_20240429.pdf,1,28,Dakshina Kannada,district_534,1755,845,77,51,128,0
+2024-04-29,ictsource_20240429.pdf,1,29,Udupi,district_549,1004,1004,48,17,65,0
+2024-04-29,ictsource_20240429.pdf,1,30,Chikkamagaluru,district_532,503,348,9,53,62,0
+2024-04-29,ictsource_20240429.pdf,1,31,Kodagu,district_541,346,346,11,22,33,0
+2024-04-29,ictsource_20240429.pdf,1,32,Bangaluru City (BBMP),ulb_276600,2440,2150,221,314,535,0

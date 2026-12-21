@@ -1,0 +1,9 @@
+year,daily_positive_exceeds_tested,cumulative_positive_exceeds_tested,negative_test_delta,negative_positive_delta,daily_test_mismatch,daily_positive_mismatch
+2017,3,0,0,0,83,80
+2018,1,0,65,67,32,33
+2019,2,0,124,125,268,270
+2020,0,0,124,124,217,217
+2021,1,0,93,93,155,155
+2022,0,0,93,93,187,183
+2023,2,6199,1,131,883,200
+2024,1,0,32,33,35,36

@@ -1,0 +1,8 @@
+{
+  "raw_rows": 76114,
+  "numeric_payload_duplicates_removed": 0,
+  "conflicting_unit_dates": 143,
+  "conflicting_rows_excluded": 286,
+  "unique_unambiguous_unit_dates": 75828,
+  "nonnumeric_cells": 150
+}

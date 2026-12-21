@@ -1,0 +1,4 @@
+/raw/
+/__pycache__/
+/results/audited_report_rows.csv
+/results/flagged_rows.csv

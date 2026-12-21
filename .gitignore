@@ -1,0 +1,16 @@
+# Unrelated earlier work and third-party documents: kept locally, not published
+/ideas/
+/analysis.py
+/results/
+/reference/
+/market_research/
+/nfhs6.pdf
+/nfhs6.txt
+
+# Downloaded source snapshots (re-download with each folder's fetch script; checksums in manifest.txt)
+raw/
+# Locally installed packages and caches
+_deps/
+__pycache__/
+*.pyc
+.venv/

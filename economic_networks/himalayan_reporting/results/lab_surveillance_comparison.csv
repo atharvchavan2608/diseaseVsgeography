@@ -1,0 +1,9 @@
+state,positivity_2023_pct,positivity_2024_pct,reported_cases_2023,reported_cases_2024,case_change_pct,positivity_change_pp,in_project_universe,case_series_comparable
+Punjab,12.35,31.5,13687.0,6260.0,-54.263169430846794,19.15,True,True
+Chandigarh,26.8,36.8,454.0,349.0,-23.12775330396476,9.999999999999996,False,True
+Kerala,15.9,24.9,17426.0,20674.0,18.638815562951905,8.999999999999998,True,True
+Maharashtra,7.8,14.5,19034.0,19385.0,1.8440685089839315,6.7,True,True
+Tripura,27.0,2.0,1447.0,1198.0,-17.208016586040088,-25.0,True,True
+Uttarakhand,34.3,18.5,4320.0,494.0,-88.56481481481482,-15.799999999999997,True,True
+Odisha,23.9,10.8,12845.0,9892.0,-22.98949007395874,-13.099999999999998,True,True
+West Bengal,22.0,10.6,30683.0,441.0,,-11.4,False,False
